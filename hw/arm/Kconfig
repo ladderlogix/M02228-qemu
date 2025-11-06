@@ -1,0 +1,6 @@
+config MSPM0L2228
+    bool
+    default y if TCG && ARM
+    depends on ARM
+    select ARMV7M
+    select MSPM0

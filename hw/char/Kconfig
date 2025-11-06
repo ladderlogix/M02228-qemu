@@ -1,0 +1,2 @@
+config MSPM0
+    bool
